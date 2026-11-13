@@ -5,6 +5,15 @@
     <link>https://raw.githubusercontent.com/jvergara054/attik-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.8.8</title>
+      <pubDate>Fri, 13 Nov 2026 20:15:39 GMT</pubDate>
+      <sparkle:version>28</sparkle:version>
+      <sparkle:shortVersionString>0.8.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Close tabs from ATTIK, and the speaker badge in the notch.</p><ul><li><b>Right-click a tab:</b> in Chrome&#x27;s and Safari&#x27;s tab lists, right-click a tab to go to it, preview it or close it. Closing works in place, so it&#x27;s the quickest way to stop a tab that&#x27;s playing sound.</li><li><b>Speaker badge in the notch:</b> apps playing sound now show the speaker badge in the notch too, not just on the floating bar.</li></ul>]]></description>
+      <enclosure url="https://github.com/jvergara054/attik-releases/releases/download/v0.8.8/ATTIK-0.8.8.zip" sparkle:edSignature="iMkZXS+Kw3KgqJH2y+5Bu0PyiLMNiCuNr8TQVjjcmTKOa7ywxW+r7NOiGlkKiIJNnUYIjARGlE4pDKyenvtDDw==" length="7252152" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.8.7</title>
       <pubDate>Mon, 26 Oct 2026 17:03:10 GMT</pubDate>
       <sparkle:version>27</sparkle:version>

@@ -5,6 +5,15 @@
     <link>https://raw.githubusercontent.com/jvergara054/attik-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Version 0.8.9</title>
+      <pubDate>Thu, 10 Dec 2026 17:28:24 GMT</pubDate>
+      <sparkle:version>29</sparkle:version>
+      <sparkle:shortVersionString>0.8.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Open and close ATTIK from the keyboard.</p><ul><li><b>Control-Shift:</b> press Control and Shift together and let go to expand or collapse the bar, or to open or tuck the notch. Shortcuts that start with Control-Shift, like Control-Shift-Tab, aren&#x27;t affected. Turn it off in Settings if you&#x27;d rather not use it.</li></ul>]]></description>
+      <enclosure url="https://github.com/jvergara054/attik-releases/releases/download/v0.8.9/ATTIK-0.8.9.zip" sparkle:edSignature="1A+ozIrtn/RvBNmERD8U1cxDFIX66AxfNHdAB4a3LAAyjOa8Zr5AxnO0U2cFkIV6HMkvgKWXbjY9TF1Ax9e8Bg==" length="7365141" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 0.8.8</title>
       <pubDate>Fri, 13 Nov 2026 20:15:39 GMT</pubDate>
       <sparkle:version>28</sparkle:version>
